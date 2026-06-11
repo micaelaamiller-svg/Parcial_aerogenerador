@@ -1,0 +1,24 @@
+VIENTO
+Media: 8.68
+Maximo: 13.10
+Minimo: 4.60
+
+TENSION
+Media: 246.76
+Maximo: 318.20
+Minimo: 28.10
+
+CORRIENTE
+Media: 1.90
+Maximo: 4.80
+Minimo: 0.00
+
+POTENCIA
+Media: 472.78
+Maximo: 1431.90
+Minimo: 0.00
+
+Energia generada: 0.5135 kWh
+Dinero equivalente: $2.53
+Correlacion: 0.7758
+Cortes: 68
